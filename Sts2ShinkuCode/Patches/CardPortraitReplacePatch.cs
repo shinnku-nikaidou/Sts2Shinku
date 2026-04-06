@@ -35,6 +35,12 @@ public static class CardPortraitReplacePatch
         [typeof(CrashLanding)] = "res://Sts2Shinku/resources/images/crash_landing.png",
         [typeof(Burn)] = "res://Sts2Shinku/resources/images/burn.png",
         [typeof(NeowsFury)] = "res://Sts2Shinku/resources/images/neows_fury.png",
+        [typeof(Shame)] = "res://Sts2Shinku/resources/images/shame.png",
+        [typeof(Turbo)] = "res://Sts2Shinku/resources/images/turbo.png",
+        [typeof(Apotheosis)] = "res://Sts2Shinku/resources/images/apotheosis.png",
+        [typeof(Apparition)] = "res://Sts2Shinku/resources/images/apparition.png",
+        [typeof(Disintegration)] = "res://Sts2Shinku/resources/images/disintegration.png",
+        [typeof(MindRot)] = "res://Sts2Shinku/resources/images/mind_rot.png",
     };
 
     public static void Postfix(CardModel __instance, ref string __result)
