@@ -19,7 +19,7 @@ public class Artifact : Sts2ShinkuCard
         new PowerVar<ArtifactPower>(1m)
     ];
 
-    public Artifact() : base(1, CardType.Skill, CardRarity.Rare, TargetType.Self) { }
+    public Artifact() : base(1, CardType.Power, CardRarity.Rare, TargetType.Self) { }
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay play)
     {
