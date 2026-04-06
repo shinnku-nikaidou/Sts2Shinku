@@ -23,6 +23,18 @@ public static class CardPortraitReplacePatch
         [typeof(DefendDefect)] = "res://Sts2Shinku/resources/images/defence.png",
         [typeof(DefendRegent)] = "res://Sts2Shinku/resources/images/defence.png",
         [typeof(DefendNecrobinder)] = "res://Sts2Shinku/resources/images/defence.png",
+        [typeof(Slimed)] = "res://Sts2Shinku/resources/images/slimed.png",
+        [typeof(Dazed)] = "res://Sts2Shinku/resources/images/dazed.png",
+        [typeof(AscendersBane)] = "res://Sts2Shinku/resources/images/ascenders_bane.png",
+        [typeof(Doubt)] = "res://Sts2Shinku/resources/images/doubt.png",
+        [typeof(Regret)] = "res://Sts2Shinku/resources/images/regret.png",
+        [typeof(Enthralled)] = "res://Sts2Shinku/resources/images/enthralled.png",
+        [typeof(Greed)] = "res://Sts2Shinku/resources/images/greed.png",
+        [typeof(PoorSleep)] = "res://Sts2Shinku/resources/images/poor_sleep.png",
+        [typeof(Writhe)] = "res://Sts2Shinku/resources/images/writhe.png",
+        [typeof(CrashLanding)] = "res://Sts2Shinku/resources/images/crash_landing.png",
+        [typeof(Burn)] = "res://Sts2Shinku/resources/images/burn.png",
+        [typeof(NeowsFury)] = "res://Sts2Shinku/resources/images/neows_fury.png",
     };
 
     public static void Postfix(CardModel __instance, ref string __result)
