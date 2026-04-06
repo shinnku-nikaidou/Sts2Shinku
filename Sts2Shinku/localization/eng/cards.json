@@ -1,4 +1,6 @@
 {
   "STS2SHINKU-REAPER.title": "Reaper",
-  "STS2SHINKU-REAPER.description": "Deal {Damage} damage to ALL enemies. Heal HP equal to unblocked damage. Exhaust."
+  "STS2SHINKU-REAPER.description": "Deal {Damage} damage to ALL enemies. Heal HP equal to unblocked damage. Exhaust.",
+  "STS2SHINKU-ARTIFACT.title": "Artifact",
+  "STS2SHINKU-ARTIFACT.description": "Gain {ArtifactPower} Artifact."
 }

@@ -41,6 +41,7 @@ public static class CardPortraitReplacePatch
         [typeof(Apparition)] = "res://Sts2Shinku/resources/images/apparition.png",
         [typeof(Disintegration)] = "res://Sts2Shinku/resources/images/disintegration.png",
         [typeof(MindRot)] = "res://Sts2Shinku/resources/images/mind_rot.png",
+        [typeof(Quadcast)] = "res://Sts2Shinku/resources/images/quadcast.png",
     };
 
     public static void Postfix(CardModel __instance, ref string __result)
