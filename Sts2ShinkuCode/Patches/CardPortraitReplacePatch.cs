@@ -11,11 +11,18 @@ public static class CardPortraitReplacePatch
     private static readonly Dictionary<System.Type, string> Replacements = new()
     {
         [typeof(BeaconOfHope)] = "res://Sts2Shinku/resources/images/beacon_of_hope.png",
+        [typeof(DemonForm)] = "res://Sts2Shinku/resources/images/demon_form.png",
+        [typeof(WraithForm)] = "res://Sts2Shinku/resources/images/wraith_form.png",
         [typeof(StrikeIronclad)] = "res://Sts2Shinku/resources/images/strike.png",
         [typeof(StrikeSilent)] = "res://Sts2Shinku/resources/images/strike.png",
         [typeof(StrikeDefect)] = "res://Sts2Shinku/resources/images/strike.png",
         [typeof(StrikeRegent)] = "res://Sts2Shinku/resources/images/strike.png",
         [typeof(StrikeNecrobinder)] = "res://Sts2Shinku/resources/images/strike.png",
+        [typeof(DefendIronclad)] = "res://Sts2Shinku/resources/images/defence.png",
+        [typeof(DefendSilent)] = "res://Sts2Shinku/resources/images/defence.png",
+        [typeof(DefendDefect)] = "res://Sts2Shinku/resources/images/defence.png",
+        [typeof(DefendRegent)] = "res://Sts2Shinku/resources/images/defence.png",
+        [typeof(DefendNecrobinder)] = "res://Sts2Shinku/resources/images/defence.png",
     };
 
     public static void Postfix(CardModel __instance, ref string __result)
